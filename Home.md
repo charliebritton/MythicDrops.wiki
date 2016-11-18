@@ -45,4 +45,4 @@ The plugin is heavily customizable and features many powerful tools, such as soc
 * Commands
   * put something here
 * General FAQ
-   
+* Features
