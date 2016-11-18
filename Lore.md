@@ -1,0 +1,14 @@
+# General Information
+You can change the lore of the item, using special selectors such as enchantments, material, tiers and the lore of the item. The lore appears on the item at the bottom by default, but the location can be changed in the [config.yml](). MythicDrops features many variables that the lore can be put on.
+
+# How to Add Lores
+You can add lores by putting the lore that you want to add by writing the lore with color codes, and using `\n` for a new line in the same lore. Each new line means a new lore.
+
+# Enchantment-Specific Lores
+The first of these ways is by the enchantment. In the enchantments folder, you can create a file with the [technical enchantment name](https://docs.oc.tc/reference/enchantments) ending in .txt so for example: `damage_all.txt` would give items enchanted with sharpness whatever lore you put in the `damage_all.txt` file.
+
+# Item Type Lores
+The next way that you can add lores to items is via the item type. You use the general name for the item, such as `sword.txt` for all swords and `pickaxe.txt` for all pickaxes.
+
+# Material / Item Specific Lore
+You can also add lore for specific items, such as diamond sword under `diamond_sword.txt`
