@@ -14,4 +14,7 @@ The next way that you can add lores to items is via the item type. You use the g
 You can also add lore for specific items, such as diamond sword under `diamond_sword.txt` and also anything that you have defined in the [itemGroups.yml]() file, such as `diamond.txt` for all diamond items, `helmet.txt` for all helmets etc.
 
 ## Tier-Specific Lores
-You can add lore to specific tiers, 
+You can add lore to specific tiers, such as setting items in the Legendary tier to have a specific lore such as: `&6So rare...` etc. These can be configured by making a file with the same name as the tier (i.e. `legendary.txt` for Legendary items`).
+
+## General Lore
+Lastly, there is a `general.txt` file for all items in general. This will give lore to all items which request a lore.
