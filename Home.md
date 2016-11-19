@@ -7,12 +7,14 @@ The plugin is heavily customizable and features many powerful tools, such as soc
 # Contents
 
 * Resources
-   * Lore
-     * Enchantments
-     * Item Types
-     * Materials
-     * Tiers
-     * general.txt
+   * [Lore](https://github.com/charliebritton/MythicDrops/wiki/Lore)
+     * [General Information](https://github.com/charliebritton/MythicDrops/wiki/Lore#general-information)
+     * [How to Add Lores](https://github.com/charliebritton/MythicDrops/wiki/Lore#how-to-add-lores)
+     * [Enchantments](https://github.com/charliebritton/MythicDrops/wiki/Lore#enchantment-specific-lores)
+     * [Item Types](https://github.com/charliebritton/MythicDrops/wiki/Lore#item-type-lores)
+     * [Materials](https://github.com/charliebritton/MythicDrops/wiki/Lore#material--item-specific-lores)
+     * [Tiers](https://github.com/charliebritton/MythicDrops/wiki/Lore#tier-specific-lores)
+     * [general.txt](https://github.com/charliebritton/MythicDrops/wiki/Lore#general-lore)
    * Mob Names
      * general.txt
    * Prefixes
